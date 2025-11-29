@@ -1,0 +1,19 @@
+{
+  "name": "digimon_server",
+  "version": "1.0.0",
+  "description": "a server made to get and store digimon data from https://digi-api.com",
+  "license": "ISC",
+  "author": "Ali Alnasser",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "run_test"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11"
+  }
+}
